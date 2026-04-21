@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORTOPECTUS | Premium Medical Web Concept</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: #f4f7f6; color: #333; }
+
+        /* Navbar */
+        nav { background: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-weight: 700; font-size: 24px; color: #0056b3; }
+        .btn-cta { background: #0056b3; color: #fff; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: 600; }
+
+        /* Hero Section (Using image4 or image6) */
+        .hero { display: flex; flex-wrap: wrap; align-items: center; padding: 50px 5%; background: #fff; }
+        .hero-text { flex: 1; min-width: 300px; padding: 20px; }
+        .hero-text h1 { font-size: 38px; color: #002d5b; margin-bottom: 15px; }
+        .hero-img { flex: 1; min-width: 300px; text-align: center; }
+        .hero-img img { width: 100%; max-width: 550px; border-radius: 15px; box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+
+        /* Services Section (Using image5 & image7) */
+        .section-title { text-align: center; margin: 50px 0 30px; font-size: 28px; color: #002d5b; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 0 5% 50px; }
+        .service-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card img { width: 100%; height: 200px; object-fit: cover; }
+        .service-card-info { padding: 20px; text-align: center; }
+        .service-card-info h3 { margin-bottom: 10px; color: #0056b3; }
+
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ORTOPECTUS</div>
+        <a href="#" class="btn-cta">Agendar Cita</a>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Integral Clinic for Thoracic Surgery & Aesthetics</h1>
+            <p>Providing world-class management for thoracic deformities and aesthetic excellence with minimally invasive techniques.</p>
+        </div>
+        <div class="hero-img">
+            <img src="image4.webp" alt="Main Medical Banner">
+        </div>
+    </header>
+
+    <h2 class="section-title">Nuestros Especialidades</h2>
+
+    <section class="services-grid">
+        <div class="service-card">
+            <img src="image7.webp" alt="Pectus Excavatum">
+            <div class="service-card-info">
+                <h3>Pectus Excavatum</h3>
+                <p>Correction with advanced minimally invasive technology.</p>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="image6.webp" alt="Wall Tumors">
+            <div class="service-card-info">
+                <h3>Wall Tumors</h3>
+                <p>Comprehensive reconstruction and surgical management.</p>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="image5.webp" alt="Hyperhidrosis">
+            <div class="service-card-info">
+                <h3>Hyperhidrosis</h3>
+                <p>Effective treatments for excessive sweating problems.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
